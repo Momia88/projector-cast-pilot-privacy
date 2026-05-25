@@ -1,0 +1,10 @@
+title: AntiGravity AI Remote Control — Privacy Policy
+description: Privacy policy for the AntiGravity AI Remote Control application
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
+include:
+  - zh-tw
